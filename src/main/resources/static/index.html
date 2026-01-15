@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NextTrip | Travel Packages</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <!-- GSAP -->
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container">
+        <h2>NextTrip</h2>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="Pages.html">Pages</a>
+            <a href="Packages.html">Packages</a>
+            <a href="Destination.html">Destinations</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Travel Packages<br><span>Crafted for You</span></h1>
+        <p>Discover stunning destinations, unique experiences, and custom itineraries.</p>
+    </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages">
+
+    <div class="package-card" data-title="Explore Bromo">
+        <h3>Explore Bromo</h3>
+        <p>7 Days Trip</p>
+        <p class="price">$450 / pack</p>
+        <button>Learn More</button>
+    </div>
+
+    <div class="package-card" data-title="Wildlife Safari">
+        <h3>Wildlife Safari</h3>
+        <p>3 Days Trip</p>
+        <p class="price">$950 / pack</p>
+        <button>Learn More</button>
+    </div>
+
+    <div class="package-card" data-title="Fuji Midnights">
+        <h3>Fuji Midnights</h3>
+        <p>5 Days Trip</p>
+        <p class="price">$750 / pack</p>
+        <button>Learn More</button>
+    </div>
+
+    <div class="package-card" data-title="Enjoy Hawaii">
+        <h3>Enjoy Hawaii</h3>
+        <p>7 Days Trip</p>
+        <p class="price">$450 / pack</p>
+        <button>Learn More</button>
+    </div>
+
+    <div class="package-card" data-title="Bali Surfing">
+        <h3>Bali Surfing</h3>
+        <p>3 Days Trip</p>
+        <p class="price">$950 / pack</p>
+        <button>Learn More</button>
+    </div>
+
+    <div class="package-card" data-title="Nusa Penida">
+        <h3>Nusa Penida</h3>
+        <p>5 Days Trip</p>
+        <p class="price">$750 / pack</p>
+        <button>Learn More</button>
+    </div>
+
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p>Full itinerary, hotel stay, meals & guided tours included.</p>
+        <button class="book-btn">Book Now</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

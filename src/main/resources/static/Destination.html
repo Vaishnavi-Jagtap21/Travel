@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>NextTrip | Destinations</title>
+
+<!-- GSAP -->
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+<link rel="stylesheet" href="Destination.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+
+    <h2 class="logo">NextTrip</h2>
+
+    
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="Pages.html">Pages</a>
+      <a href="Packages.html">Packages</a>
+      <a href="Destination.html" class="active">Destinations</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="page-hero">
+  <h1 class="hero-title">Journey Through Beautiful Destinations</h1>
+  <p class="hero-subtitle">
+    Hand-picked journeys crafted for unforgettable memories
+  </p>
+</section>
+
+
+<!-- DESTINATIONS -->
+<section class="destinations">
+  <h1 class="section-title">Popular Destinations</h1>
+
+  <div class="card-grid">
+
+    <!-- CARD 1 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.8</span>
+        <img src="picture9.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Mombasa Island</h3>
+        <p>📍 Kenya</p>
+        <button class="see-more" data-destination="Mombasa Island 📍 Kenya">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.4</span>
+        <img src="picture10.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Addu City</h3>
+        <p>📍 Maldives</p>
+        <button class="see-more" data-destination="Addu City Maldives">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.6</span>
+        <img src="picture11.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Garden City</h3>
+        <p>📍 Singapore</p>
+        <button class="see-more" data-destination="Garden City Singapore">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.1</span>
+        <img src="picture12.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Giza</h3>
+        <p>📍 Egypt</p>
+        <button class="see-more" data-destination="Giza Egypt">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.9</span>
+        <img src="picture13.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Dubai</h3>
+        <p>📍 UAE</p>
+        <button class="see-more" data-destination="Dubai UAE">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 3.9</span>
+        <img src="picture6.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Cape Town</h3>
+        <p>📍 South Africa</p>
+        <button class="see-more" data-destination="Cape Town South Africa">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.8</span>
+        <img src="picture8.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Mombasa Island</h3>
+        <p>📍 Kenya</p>
+       <button class="see-more" data-destination="Mombasa Island 📍 Kenya">See more</button>
+      </div>
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="card">
+      <div class="img-box">
+        <span class="rating">★ 4.8</span>
+        <img src="picture7.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Mombasa Island</h3>
+        <p>📍 Kenya</p>
+       <button class="see-more" data-destination="Mombasa Island 📍 Kenya">See more</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="destination.js"></script>
+</body>
+</html>

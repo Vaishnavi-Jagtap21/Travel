@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Your Trip</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="booking.css">
+
+    <!-- Optional: GSAP animation -->
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+    <!-- LEFT : LOGO -->
+    <div class="nav-left">
+        <h2 class="logo">Travel Booking</h2>
+    </div>
+
+    <!-- CENTER : NAV LINKS -->
+    <div class="nav-center">
+        <a href="index.html">Home</a>
+        <a href="Pages.html">Pages</a>
+        <a href="Packages.html" class="active">Packages</a>
+        <a href="Destination.html">Destinations</a>
+    </div>
+
+    <!-- RIGHT : LOGOUT -->
+    <div class="nav-right">
+        <a href="#" onclick="logout()" class="logout-btn">Logout</a>
+    </div>
+</nav>
+
+
+    <!-- Booking Card -->
+    <div class="booking-card">
+        <h2>Book a Trip</h2>
+
+        <input id="place" placeholder="Place" readonly>
+
+
+        <input
+            type="number"
+            id="people"
+            placeholder="Number of people"
+            min="1"
+            required
+        >
+
+        <button onclick="createBooking()">Book Now</button>
+
+        <p id="msg"></p>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="booking.js"></script>
+
+    <script>
+        // Redirect if not logged in
+        if (!localStorage.getItem("userId")) {
+            window.location.href = "auth.html";
+        }
+
+        // GSAP animation
+        gsap.from(".booking-card", {
+            y: 40,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out"
+        });
+
+        function logout() {
+            localStorage.removeItem("userId");
+            window.location.href = "auth.html";
+        }
+        const place = localStorage.getItem("selectedPlace");
+        if (place) {
+            document.getElementById("place").value = place;
+        }
+    </script>
+
+</body>
+</html>
